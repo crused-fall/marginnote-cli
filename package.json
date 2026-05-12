@@ -1,0 +1,25 @@
+{
+  "name": "marginnote-cli",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Independent read-write CLI for inspecting MarginNote native capabilities, updating supported AI preferences, and local evidence.",
+  "type": "commonjs",
+  "bin": {
+    "marginnote-cli": "bin/marginnote-cli.js"
+  },
+  "scripts": {
+    "check:ci": "node scripts/check-ci.js",
+    "check": "npm run check:ci && npm run smoke",
+    "test": "node --test tests/cli.test.js tests/native-ai-preferences.test.js tests/native-ai.test.js tests/registry.test.js",
+    "smoke": "node scripts/smoke.js",
+    "smoke:json": "node scripts/smoke.js --json",
+    "smoke:compact": "node scripts/smoke.js --compact",
+    "install-local": "npm link"
+  },
+  "dependencies": {
+    "commander": "^12.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
