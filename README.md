@@ -113,6 +113,7 @@ It uses a temporary defaults domain, runs a real `export -> set -> readback -> r
 
 ## Repository docs
 
+- Public GitHub repository: `https://github.com/crused-fall/marginnote-cli`
 - `AGENTS.md` documents the repository scope and verification rules.
 - `PROJECT_STATUS.md` captures the current phase and short-term direction.
 - `PROJECT_MEMORY.md` captures the durable product boundary and release assumptions.

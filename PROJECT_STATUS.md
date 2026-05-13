@@ -9,6 +9,8 @@ Last updated: 2026-05-12
 - The public command surface remains stable: doctor, overview, capabilities, app, ai, and raw read.
 
 ## What is in place
+- Public GitHub repository exists at `crused-fall/marginnote-cli`.
+- Local `main` tracks `origin/main`.
 - `README.md`, `AGENTS.md`, `PROJECT_MEMORY.md`, and `CHANGELOG.md` now document the standalone boundary.
 - `check:ci` runs syntax checks plus `node:test` contract coverage.
 - `check` adds the local smoke path on top of `check:ci`.

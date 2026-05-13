@@ -8,6 +8,7 @@ Canonical long-term memory for `marginnote-cli`.
 ## Durable decisions
 - `marginnote-cli` is the standalone read-write CLI for MarginNote native capabilities.
 - `mnaipro` remains the plugin / agent workflow CLI, and `mn-obsidian-bridge` remains the separate bridge CLI.
+- The canonical GitHub repository for this package is `crused-fall/marginnote-cli`; keep package metadata and GitHub workflows aligned with that standalone boundary.
 - CI-safe verification is `npm run check:ci`.
 - Local end-to-end verification is `npm run check` or `npm run smoke`.
 - `npm pack --dry-run` is the release artifact sanity check.
